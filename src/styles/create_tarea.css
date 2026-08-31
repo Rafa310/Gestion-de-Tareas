@@ -1,0 +1,88 @@
+.crear-container,
+.editar-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.crear-container h2,
+.editar-container h2 {
+    margin-bottom: 24px;
+    text-align: center;
+    color: #1f2937;
+    font-size: 1.8rem;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+    color: #374151;
+    font-size: 14px;
+}
+
+.campo input,
+.campo textarea,
+.campo select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.campo input:focus,
+.campo textarea:focus,
+.campo select:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.campo textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.botones-form {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.botones-form .btn {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.btn-secondary {
+    background: #e5e7eb;
+    color: #1f2937;
+}
+
+.btn-secondary:hover {
+    background: #d1d5db;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .crear-container,
+    .editar-container {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    .botones-form {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,119 @@
+/* Overlay del modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Modal genérico */
+.modal {
+    background: white;
+    padding: 32px;
+    border-radius: 16px;
+    max-width: 450px;
+    width: 90%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    animation: slideIn 0.3s ease;
+}
+
+/* Tarjeta de confirmación */
+.tarjeta-confirmacion h2 {
+    color: #dc2626;
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.tarjeta-confirmacion p {
+    color: #4b5563;
+    margin: 16px 0;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Tarjeta de detalle */
+.tarjeta-detalle h2 {
+    color: #1f2937;
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.tarjeta-detalle p {
+    color: #4b5563;
+    margin: 8px 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.tarjeta-detalle p strong {
+    color: #1f2937;
+}
+
+/* Tarjeta de salida */
+.tarjeta-salida h2 {
+    color: #f59e0b;
+    margin-top: 0;
+}
+
+.tarjeta-salida p {
+    color: #4b5563;
+    margin: 16px 0;
+}
+
+/* Acciones del modal */
+.modal-acciones {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.modal-acciones .btn {
+    flex: 1;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: scale(0.9) translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1) translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .modal {
+        padding: 24px;
+    }
+
+    .modal-acciones {
+        flex-direction: column;
+    }
+
+    .modal-acciones .btn {
+        padding: 12px;
+    }
+}
